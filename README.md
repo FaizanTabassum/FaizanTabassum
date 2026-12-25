@@ -25,19 +25,31 @@ I wrote CCD and peripheral drivers for Cortex-M hardware and used oscilloscopes 
 
 ## On the bench
 
-| Build | What it does |
-| --- | --- |
-| [SelfPlanter](https://github.com/FaizanTabassum/SelfPlanter) | Schedules relays on an Arduino Mega and saves settings from an OLED menu to EEPROM. [Watch demo](https://www.youtube.com/shorts/UUdvqYnQaXs) |
-| [Curtain Controller](https://github.com/FaizanTabassum/ESPCurtainController) | Drives a curtain motor with an ESP32, BLE setup and end-stop switches. [Watch demo](https://www.youtube.com/watch?v=mknOZel5K7s) |
-| [Articubot One](https://github.com/FaizanTabassum/articubot_one) | Fits a Raspberry Pi, camera and encoder motors into a single-piece printable chassis adapted from Josh Newans’ ROS 2 robot. [Watch demo](https://www.youtube.com/shorts/J9USV1I4D2U) |
-| [Aventus Autoflora](https://github.com/FaizanTabassum/Aventus_autoflora) | Combines ESP-NOW sensor readings, ESP32-CAM video and Python logging to monitor plants and explore disease detection. |
+<p align="center">
+  <a href="https://github.com/FaizanTabassum/SelfPlanter"><img width="49%" src="portfolio/plant.svg" alt="SelfPlanter — scheduled relay control on Arduino Mega"></a>
+  <a href="https://github.com/FaizanTabassum/ESPCurtainController"><img width="49%" src="portfolio/curtain.svg" alt="Curtain Controller — ESP32 motor control with end stops"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/FaizanTabassum/articubot_one"><img width="49%" src="portfolio/robot.svg" alt="Articubot One — 3D-printed ROS 2 robot"></a>
+  <a href="https://github.com/FaizanTabassum/Aventus_autoflora"><img width="49%" src="portfolio/network.svg" alt="Aventus Autoflora — ESP-NOW plant health monitoring"></a>
+</p>
+
+<p align="center">
+  <strong>Watch demos</strong>　 <a href="https://www.youtube.com/shorts/UUdvqYnQaXs">SelfPlanter</a>　 ·　 <a href="https://www.youtube.com/watch?v=mknOZel5K7s">Curtain Controller</a>　 ·　 <a href="https://www.youtube.com/shorts/J9USV1I4D2U">Articubot One</a>
+</p>
 
 <details>
-<summary><strong>Tools and platforms</strong></summary>
+<summary>How each build works</summary>
 
-- **Firmware** — C, C++, FreeRTOS, STM32, Nordic nRF, ESP32, Arduino
-- **Linux and robotics** — Raspberry Pi, BeagleBone, ROS 2
-- **Vision and data** — Python, OpenCV, TensorFlow, NumPy, Matplotlib
-- **Testing** — Git, Ceedling, oscilloscopes, logic analyzers
+| Build | What it does |
+| --- | --- |
+| [SelfPlanter](https://github.com/FaizanTabassum/SelfPlanter) | Schedules relays on an Arduino Mega and saves settings from an OLED menu to EEPROM. |
+| [Curtain Controller](https://github.com/FaizanTabassum/ESPCurtainController) | Drives a curtain motor with an ESP32, BLE setup and end-stop switches. |
+| [Articubot One](https://github.com/FaizanTabassum/articubot_one) | Fits a Raspberry Pi, camera and encoder motors into a single-piece printable chassis adapted from Josh Newans’ ROS 2 robot. |
+| [Aventus Autoflora](https://github.com/FaizanTabassum/Aventus_autoflora) | Combines ESP-NOW sensor readings, ESP32-CAM video and Python logging to monitor plants and explore disease detection. |
 
 </details>
+
+## Tools and platforms
+
+<img width="100%" src="portfolio/tools.svg" alt="Firmware — C, C++, FreeRTOS, STM32, Nordic nRF, ESP32, Arduino · Linux and robotics — Raspberry Pi, BeagleBone, ROS 2 · Vision and data — Python, OpenCV, TensorFlow, NumPy, Matplotlib · Testing — Git, Ceedling, oscilloscopes, logic analyzers">
