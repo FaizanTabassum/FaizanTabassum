@@ -35,7 +35,7 @@ I wrote CCD and peripheral drivers for Cortex-M hardware and used oscilloscopes 
 </p>
 
 <p align="center">
-  <strong>Watch demos</strong>　 <a href="https://www.youtube.com/shorts/UUdvqYnQaXs">SelfPlanter</a>　 ·　 <a href="https://www.youtube.com/watch?v=mknOZel5K7s">Curtain Controller</a>　 ·　 <a href="https://www.youtube.com/shorts/J9USV1I4D2U">Articubot One</a>
+  <strong>Watch demos</strong>　 <a href="https://www.youtube.com/shorts/UUdvqYnQaXs">SelfPlanter</a>　 ·　 <a href="https://youtube.com/shorts/IlOQ-GnwGh0?si=G6005VMWR4Fd-qBg">Curtain Controller</a>　 ·　 <a href="https://www.youtube.com/shorts/J9USV1I4D2U">Articubot One</a>
 </p>
 
 <details>
