@@ -8,6 +8,12 @@ I write firmware for devices ranging from industrial gas detectors to spectromet
 
 ## On my wrist
 
+<a href="https://faizantabassum.github.io/AdaptiveWake/"><img width="100%" src="https://raw.githubusercontent.com/FaizanTabassum/AdaptiveWake/main/docs/assets/cover.jpg" alt="AdaptiveWake — a motion-aware alarm for Wear OS. Try the interactive watch demo."></a>
+
+I built [**AdaptiveWake**](https://github.com/FaizanTabassum/AdaptiveWake) to wake me a little earlier if I’m already stirring. It schedules the fixed alarm first, then checks wrist movement in 30-second windows on the watch.
+
+[Try the watch demo](https://faizantabassum.github.io/AdaptiveWake/#demo) · [Get the Wear OS preview](https://github.com/FaizanTabassum/AdaptiveWake/releases/tag/v0.4.0)
+
 <p align="center">
   <a href="https://github.com/FaizanTabassum/galaxyreels"><img width="49%" src="portfolio/bezel.svg" alt="GalaxyReels Link — turn a Galaxy Watch bezel to scroll Reels on Android"></a>
   <a href="https://github.com/FaizanTabassum/rally-lens"><img width="49%" src="portfolio/court.svg" alt="Rally Lens — track a badminton player and review possible swings in short replays"></a>
